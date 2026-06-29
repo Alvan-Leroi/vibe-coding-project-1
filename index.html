@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Alvan Leroi — Frontend Developer</title>
+<meta name="description" content="Portfolio of Alvan Leroi, a frontend developer building bold, game-inspired web experiences." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <img class="hero-bg" src="hero-bg.jpg" alt="" aria-hidden="true" />
+    <div class="hero-overlay"></div>
+
+    <nav class="nav container">
+      <a href="#top" class="logo">AL<span>.</span></a>
+      <div class="nav-links">
+        <a href="#passions">Passions</a>
+        <a href="#projects">Projects</a>
+        <a href="#goal">Goal</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid container">
+      <div class="hero-copy">
+        <span class="chip"><span class="dot"></span> Frontend Developer</span>
+        <h1 class="display"><span>Alvan</span><span class="gradient">Leroi.</span></h1>
+        <p class="lede">
+          Crafting one of the greatest websites on the internet — pixel by pixel, frame by frame.
+          Powered by too much gaming and a deep love for interfaces that feel alive.
+        </p>
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary">View my projects →</a>
+          <a href="#passions" class="btn btn-ghost">Explore my passions</a>
+        </div>
+      </div>
+
+      <aside class="stat-panel">
+        <div class="stat-blur"></div>
+        <p class="kicker">/ now playing</p>
+        <p class="stat-title">Marvel Rivals<span>Competitive ranked grind</span></p>
+        <div class="stat-grid">
+          <div><p class="stat-num">5+</p><p class="stat-lbl">Years coding</p></div>
+          <div><p class="stat-num">∞</p><p class="stat-lbl">Hours gamed</p></div>
+          <div><p class="stat-num">100%</p><p class="stat-lbl">Focus on craft</p></div>
+          <div><p class="stat-num">01</p><p class="stat-lbl">Goal: greatness</p></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- PASSIONS -->
+  <section id="passions" class="container section">
+    <div class="section-head">
+      <div>
+        <p class="kicker">/ passions</p>
+        <h2>Forged by <span class="gradient">too much gaming</span></h2>
+      </div>
+      <span class="section-meta">03 / obsessions</span>
+    </div>
+    <div class="cards" id="passion-cards"></div>
+  </section>
+
+  <!-- GOAL -->
+  <section id="goal" class="goal">
+    <div class="container goal-grid">
+      <div>
+        <p class="kicker">/ the goal</p>
+        <h2>Mission brief.</h2>
+      </div>
+      <div class="goal-copy">
+        <p>My goal as a frontend developer is simple and impossibly ambitious at the same time:
+          <strong>create one of the greatest websites on the internet.</strong></p>
+        <p>Not the loudest. Not the most cluttered. The one people quietly return to because every
+          click, every transition, every detail respects their time and rewards their attention.</p>
+        <p>Gaming taught me that systems made of small, polished moments add up to something
+          unforgettable. That's the bar I bring to the web.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="container section">
+    <div class="section-head">
+      <div>
+        <p class="kicker">/ selected work</p>
+        <h2><span class="gradient">Projects.</span></h2>
+      </div>
+    </div>
+    <ul class="project-list" id="project-list"></ul>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="footer">
+    <div class="container footer-row">
+      <div>
+        <p class="foot-title">Let's build something great.</p>
+        <p class="foot-sub">Open to collaborations and squad-ups.</p>
+      </div>
+      <a href="mailto:hello@alvanleroi.dev" class="btn btn-ghost">hello@alvanleroi.dev →</a>
+    </div>
+    <div class="copy">© <span id="year"></span> Alvan Leroi. Built with too much gaming.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
